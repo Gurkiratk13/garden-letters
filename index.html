@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Overgrown</title>
+  <meta name="description" content="Type a few words and let a garden grow over them, then mail it to someone as a letter.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="garden">
+  <canvas id="garden" aria-hidden="true"></canvas>
+  <!-- Invisible, but real: it brings up phone keyboards and works with screen readers. -->
+  <input id="words" type="text" maxlength="48" aria-label="Your words, up to 48 characters"
+         autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done">
+
+  <button id="over" type="button">Start over</button>
+  <div id="themes" role="group" aria-label="Colors" hidden></div>
+  <div id="tools">
+    <button id="plants" type="button"><span>Plants: </span><span id="kind" aria-live="polite">Wild mix</span></button>
+    <button id="lettering" type="button"><span>Font: </span><span id="face" aria-live="polite">Classic</span></button>
+    <div id="size" role="group" aria-label="Letter size"><button id="smaller" type="button" aria-label="Smaller letters">A</button><button id="bigger" type="button" aria-label="Bigger letters">A</button></div>
+    <button id="colors" type="button" aria-label="Colors" aria-expanded="false" aria-controls="themes"><i></i><i></i><i></i></button>
+    <button id="save" type="button">Save a picture</button>
+    <button id="rain" type="button">Make it rain</button>
+    <button id="mail" type="button">Mail this</button>
+  </div>
+  <button id="sign" type="button" aria-label="About"></button>
+
+  <!-- Page two: the letter -->
+  <main id="letter">
+    <div id="top"><button id="back" class="plain" type="button">Back to the garden</button></div>
+    <div id="paper">
+      <p id="note" class="unseen" aria-live="polite"></p>
+      <button id="stamp" type="button"></button>
+    </div>
+    <div id="tray">
+      <div id="tags">
+        <button id="tag-face" class="tag" type="button"><small>Lettering</small><b></b></button>
+        <button id="tag-weather" class="tag" type="button"><small>Weather</small><b></b></button>
+        <button id="tag-visitor" class="tag" type="button"><small>Visitor</small><b></b></button>
+      </div>
+      <div id="envelopes" role="group" aria-label="Colors"></div>
+      <button id="send" class="seal" type="button">Send</button>
+    </div>
+    <div id="after">
+      <button id="reply" class="tag" type="button">Write one back</button>
+      <button id="grow" class="tag" type="button">Grow a garden</button>
+    </div>
+  </main>
+
+  <!-- What someone sees when they open a link -->
+  <section id="arrival" aria-label="A letter for you">
+    <h1>A letter for you</h1>
+    <div id="envelope">
+      <div class="lining"></div>
+      <div class="sheet"></div>
+      <div class="pocket"></div>
+      <div class="flap"></div>
+      <button id="open" class="seal" type="button">Open</button>
+    </div>
+  </section>
+
+  <dialog id="about" aria-labelledby="about-title">
+    <h2 id="about-title">Overgrown</h2>
+    <p>Type a few words and let the garden take them back. Moss creeps over the letters and everything else grows up from the soil.</p>
+    <p>Hold and drag anywhere to water it. Wet spots grow more. When you like it, mail it to someone as a letter.</p>
+    <p id="maker">made by gk</p>
+    <button id="enough" type="button">Close</button>
+  </dialog>
+  <dialog id="sent" aria-labelledby="sent-title">
+    <h2 id="sent-title">Your letter is sealed</h2>
+    <p>Anyone with this link can read your note. The note is stored in the link itself, and nowhere else.</p>
+    <p id="local" hidden>This page isn’t online yet, so for now the link only opens on this computer.</p>
+    <input id="link" type="text" readonly aria-label="The link to your letter">
+    <div id="ways">
+      <button id="copy" type="button" autofocus>Copy link</button>
+      <button id="peek" type="button">See what they’ll see</button>
+      <button id="keep" type="button">Save a picture</button>
+    </div>
+    <button id="close" class="plain" type="button">Keep writing</button>
+  </dialog>
+
+  <script src="helpers.js"></script>
+  <script src="moss.js"></script>
+  <script src="plants.js"></script>
+  <script src="garden.js"></script>
+  <script src="letter.js"></script>
+</body>
+</html>
