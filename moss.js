@@ -1,6 +1,6 @@
 /**
  * @file Finds the top edges of each letter and grows moss on them.
- * Overgrown, made by gk and built with assistance from Claude.
+ * Garden Letters, made by gk and built with assistance from Claude.
  */
 
 /* ---------- moss: finds every upward-facing edge of a letter and settles there ---------- */

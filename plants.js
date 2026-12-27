@@ -1,6 +1,6 @@
 /**
  * @file Draws the flowers, ferns, grass and mushrooms. Everything starts at the soil and grows up.
- * Overgrown, made by gk and built with assistance from Claude.
+ * Garden Letters, made by gk and built with assistance from Claude.
  */
 
 /* ---------- plants: all start at the soil (0, 0) and grow up; 1 unit = 1 em ---------- */

@@ -1,4 +1,4 @@
-# Overgrown
+# Garden Letters
 
 Type a few words and let a garden grow over them, then mail it to someone as a letter.
 

@@ -1,7 +1,7 @@
 /**
  * @file Page two: the letter. The same garden grows on a sheet of paper, gets sealed in an
  * envelope and is sent as a link. Loads last, and starts the page.
- * Overgrown, made by gk and built with assistance from Claude.
+ * Garden Letters, made by gk and built with assistance from Claude.
  */
 
 const WEATHER = [

@@ -1,6 +1,6 @@
 /**
  * @file Page one: the garden. Decides where letters go, then moves and draws everything.
- * Overgrown, made by gk and built with assistance from Claude.
+ * Garden Letters, made by gk and built with assistance from Claude.
  */
 
 /* ---------- the garden ---------- */
@@ -1231,7 +1231,7 @@ async function savePicture() {
   if (!blob) {
     return;
   }
-  const file = new File([blob], 'overgrown.png', { type: 'image/png' });
+  const file = new File([blob], 'garden-letters.png', { type: 'image/png' });
   if (matchMedia('(pointer: coarse)').matches && navigator.canShare?.({ files: [file] })) {
     try {
       await navigator.share({ files: [file] });
@@ -1260,7 +1260,7 @@ const fine = matchMedia('(pointer: fine)').matches;
  */
 function keep(key, value) {
   try {
-    localStorage.setItem('overgrown-' + key, value);
+    localStorage.setItem('garden-letters-' + key, value);
   } catch {}
 }
 
@@ -1271,7 +1271,7 @@ function keep(key, value) {
  */
 function recall(key) {
   try {
-    return localStorage.getItem('overgrown-' + key);
+    return localStorage.getItem('garden-letters-' + key);
   } catch {
     return null;
   }

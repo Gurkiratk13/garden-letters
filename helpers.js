@@ -1,7 +1,7 @@
 /**
  * @file Colors, random numbers and small math helpers that every other file uses.
  * Loads first.
- * Overgrown, made by gk and built with assistance from Claude.
+ * Garden Letters, made by gk and built with assistance from Claude.
  */
 
 /* ---------- colors ---------- */
